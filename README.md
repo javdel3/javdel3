@@ -1,5 +1,5 @@
 ### Hello, I'm Javier Delgado 👋 
-*Electrical Engineering Student | Embedded Systems | Control Systems | Power*
+*Electrical Engineering Student | Embedded Systems | Control Systems | Power Systems*
 
 ## Current Projects:
 - [Autonomous Parking-Lot Monitoring Rover](https://github.com/jdelg108): Developing an autonomous mobile robotics platform integrating sensor-based navigation, computer vision, license-plate recognition, and parking-permit verification.
